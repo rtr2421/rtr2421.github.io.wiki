@@ -2,7 +2,7 @@
 
 Battery connections need to be rock solid or the rio browns out under vibration. Drill out battery hole to accept larger bolt, paired with a nylock nut.
 
-Batteries need to be checked properly and taken out of competition rotation if they don't have the capacity.
+Batteries need to be checked properly and taken out of competition rotation if they don't have the capacity. We should be buying 1 or 2 each year. Having 4 batteries at competition is the bare minimum.
 
 ## Stuff that worked well
 
