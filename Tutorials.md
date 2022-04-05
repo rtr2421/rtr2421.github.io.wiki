@@ -4,6 +4,8 @@
 ## Electronics
 
 ## CAD
+
+* [Free Autodesk Products and tutorials](http://www.autodesk.com/first)
 * [Building an assembly from STEP files and self made components](https://www.youtube.com/watch?v=HiSOCPizpCo)
 
 ## Software
