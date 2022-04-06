@@ -13,9 +13,15 @@ Quadrature Rotary encoders give you a speed or distance, and a direction, of a r
 
 ## Switches
 
-Switches are used to know when an event has happened or when something got to a certain position. They plug into the DIO port of the RIO. Remember the DIO port has a pull up resistor so is normally on; your sensor needs to ground things out to indicate the device has been tripped.
+Switches are used to know when an event has happened or when something got to a certain position. They plug into the DIO port of the RIO. Remember the DIO port has a pull up resistor so is normally on; your sensor needs to ground things out to indicate the device has been tripped. e.g.
+```Java
+private DigitalInput sensor;
+public boolean ballInChute() {
+  return ! sensor.get(); // sensor tripped, therefore grounded out signal
+}
+```
 
-[Beam Break Sensor](https://www.adafruit.com/product/2168) this shoots an IR beam from one unit that's picked up by the other unit. It works well with the RIO. We have been powering the LED side from the 12v/500ma port on the VRM to get the most range. 5V didn't travel far
+[Beam Break Sensor](https://www.adafruit.com/product/2168) this shoots an IR beam from one unit that's picked up by the other unit. It works well with the RIO, even able to catch a ball flying by. We have been powering the LED side from the 12v/500ma port on the VRM to get the most range. 5V didn't travel far.
 
 Various switches - We have some microswitches and industrial switches. 
 
